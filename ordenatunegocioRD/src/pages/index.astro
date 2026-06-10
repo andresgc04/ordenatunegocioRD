@@ -1,0 +1,684 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+
+const title: string =
+  "Ordena Tu Negocio RD | Consultoría Empresarial y Estrategia";
+---
+
+<MainLayout title={title}>
+  <main>
+    <!-- Hero Section -->
+    <section
+      class="relative overflow-hidden pt-12 pb-24 md:pt-32 md:pb-48 bg-background bg-[radial-gradient(at_0%_0%,rgba(10,37,64,0.03)_0,transparent_50%),radial-gradient(at_100%_100%,rgba(212,175,55,0.05)_0,transparent_50%)]"
+      id="inicio"
+    >
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-12 items-center"
+      >
+        <div class="z-10 text-center lg:text-left">
+          <span
+            class="inline-block px-4 py-1.5 mb-6 text-xs font-semibold uppercase tracking-[0.2em] text-primary border border-outline-variant bg-surface-container-low rounded-full"
+            >Consultoría de Élite</span
+          >
+          <h1
+            class="text-4xl md:text-5xl lg:text-6xl font-bold text-primary mb-6 leading-tight font-display"
+          >
+            Ordena Tu Negocio RD — Consultoría Empresarial y Estrategia
+            Financiera
+          </h1>
+          <p
+            class="text-lg md:text-xl text-on-surface-variant mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed"
+          >
+            Transformamos el caos operativo en una estructura de crecimiento
+            sostenible. Expertos en optimización fiscal y rentabilidad
+            corporativa en la República Dominicana.
+          </p>
+          <div
+            class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+          >
+            <button
+              class="bg-primary text-white text-sm font-bold px-8 py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-primary/90 transition-all"
+            >
+              Comenzar Ahora <span class="material-symbols-outlined"
+                >arrow_forward</span
+              >
+            </button>
+            <button
+              class="border border-primary text-primary text-sm font-bold px-8 py-4 rounded-lg flex items-center justify-center gap-2 hover:bg-surface-container-low transition-all"
+            >
+              Ver Servicios
+            </button>
+          </div>
+        </div>
+        <div class="relative lg:h-[500px] mt-12 lg:mt-0">
+          <div
+            class="absolute inset-0 bg-secondary/5 rounded-[40px] rotate-3 blur-2xl"
+          >
+          </div>
+          <img
+            alt="Dashboard Financiero"
+            class="w-full h-auto lg:h-full object-cover rounded-3xl shadow-2xl relative z-10"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSU0edScIBRBzbJGVCz5fyylshLdgcgzBmkpMDqHFvR1NFcVi7fOmKqrNJLEVDJmfThRt8eRbWoAl-yUwz296brOSDddOYP0uw8CldpLYuoYcKFf79-luDYyKCrhl_UkocfGDjXqCSe7bchN8IoK1BlfuEjcZDGbH-2NSAGCfrOnJNaNwngu3Ynoam8t_qK3kSiZyv3KdoT_rqvsIsfmoT2P3sLIweMkLd7_HQZXxob7GKY3XLc-UwVoW11YJABcdsyD0p7FRFTTY"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- Mission/Propuesta Section -->
+    <section class="py-16 md:py-section-gap bg-surface-container-lowest">
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <div class="text-center mb-12 md:mb-16">
+          <h2
+            class="text-3xl md:text-4xl font-bold text-primary mb-4 font-display"
+          >
+            Nuestra Propuesta de Valor
+          </h2>
+          <div class="w-20 h-1 bg-secondary mx-auto"></div>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-6"
+        >
+          <div
+            class="p-8 border border-outline-variant rounded-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >analytics</span
+            >
+            <h3 class="text-xl md:text-2xl font-bold text-primary mb-4">
+              Análisis Profundo
+            </h3>
+            <p class="text-base text-on-surface-variant leading-relaxed">
+              Auditamos cada rincón de su estructura para identificar fugas de
+              capital y oportunidades de optimización inmediata.
+            </p>
+          </div>
+          <div
+            class="p-8 border border-outline-variant rounded-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >account_tree</span
+            >
+            <h3 class="text-xl md:text-2xl font-bold text-primary mb-4">
+              Estructura Robusta
+            </h3>
+            <p class="text-base text-on-surface-variant leading-relaxed">
+              Diseñamos organigramas y procesos que permiten a los dueños
+              liberarse de la carga operativa diaria.
+            </p>
+          </div>
+          <div
+            class="p-8 border border-outline-variant rounded-xl hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 md:col-span-2 lg:col-span-1 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >verified_user</span
+            >
+            <h3 class="text-xl md:text-2xl font-bold text-primary mb-4">
+              Cumplimiento Total
+            </h3>
+            <p class="text-base text-on-surface-variant leading-relaxed">
+              Garantizamos tranquilidad legal y fiscal ante la DGII, protegiendo
+              el patrimonio de su empresa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Servicios Grid Section -->
+    <section class="py-16 md:py-section-gap bg-surface" id="servicios">
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <div
+          class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 md:mb-16 gap-6"
+        >
+          <div class="max-w-2xl">
+            <h2
+              class="text-3xl md:text-4xl font-bold text-primary mb-4 font-display"
+            >
+              Soluciones Integrales para Empresas
+            </h2>
+            <p class="text-lg text-on-surface-variant">
+              Servicios especializados diseñados para la realidad económica del
+              mercado dominicano.
+            </p>
+          </div>
+          <button
+            class="text-primary font-bold flex items-center gap-2 hover:text-secondary transition-all whitespace-nowrap"
+          >
+            Ver todos los servicios <span class="material-symbols-outlined"
+              >trending_flat</span
+            >
+          </button>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-6"
+        >
+          <!-- Card 1 -->
+          <div
+            class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-t-2 border-secondary hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >payments</span
+            >
+            <h4 class="text-xl font-bold text-primary mb-3">
+              Contabilidad Externa
+            </h4>
+            <p class="text-on-surface-variant mb-6 text-sm">
+              Manejo profesional de sus libros, conciliaciones bancarias y
+              reportes financieros mensuales.
+            </p>
+            <ul class="space-y-2 text-sm font-semibold text-primary">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Reportes de Resultados
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Gestión de CxP y CxC
+              </li>
+            </ul>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-t-2 border-secondary hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >corporate_fare</span
+            >
+            <h4 class="text-xl font-bold text-primary mb-3">
+              Asesoría de Impuestos
+            </h4>
+            <p class="text-on-surface-variant mb-6 text-sm">
+              Estrategias legales para minimizar la carga fiscal y cumplimiento
+              estricto de las normativas DGII.
+            </p>
+            <ul class="space-y-2 text-sm font-semibold text-primary">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Declaraciones IR-1 / IR-2
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Gestión de ITBIS (606, 607)
+              </li>
+            </ul>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-t-2 border-secondary hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >groups</span
+            >
+            <h4 class="text-xl font-bold text-primary mb-3">Gestión de RRHH</h4>
+            <p class="text-on-surface-variant mb-6 text-sm">
+              Outsourcing de nómina, TSS, y manejo de relaciones laborales según
+              el código de trabajo.
+            </p>
+            <ul class="space-y-2 text-sm font-semibold text-primary">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Reportes Sirla y TSS
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Cálculo de Prestaciones
+              </li>
+            </ul>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-t-2 border-secondary hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >handshake</span
+            >
+            <h4 class="text-xl font-bold text-primary mb-3">
+              Outsourcing Administrativo
+            </h4>
+            <p class="text-on-surface-variant mb-6 text-sm">
+              Delegue las tareas operativas para enfocarse en la visión
+              estratégica de su negocio.
+            </p>
+            <ul class="space-y-2 text-sm font-semibold text-primary">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Pagos a Proveedores
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Control de Inventarios
+              </li>
+            </ul>
+          </div>
+          <!-- Card 5 -->
+          <div
+            class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-t-2 border-secondary hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >query_stats</span
+            >
+            <h4 class="text-xl font-bold text-primary mb-3">
+              Estrategia Financiera
+            </h4>
+            <p class="text-on-surface-variant mb-6 text-sm">
+              Presupuestos, proyecciones y KPIs para medir el éxito real de sus
+              inversiones.
+            </p>
+            <ul class="space-y-2 text-sm font-semibold text-primary">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Análisis de Rentabilidad
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Planificación de Cash Flow
+              </li>
+            </ul>
+          </div>
+          <!-- Card 6 -->
+          <div
+            class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border-t-2 border-secondary hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(10,37,64,0.08)] transition-all duration-300 opacity-0 translate-y-10 reveal-card"
+          >
+            <span class="material-symbols-outlined text-secondary text-4xl mb-6"
+              >workspace_premium</span
+            >
+            <h4 class="text-xl font-bold text-primary mb-3">
+              Consultoría Premium
+            </h4>
+            <p class="text-on-surface-variant mb-6 text-sm">
+              Acompañamiento personalizado 1-a-1 para decisiones críticas de
+              alto impacto.
+            </p>
+            <ul class="space-y-2 text-sm font-semibold text-primary">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Reestructuración Societaria
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-secondary text-lg"
+                  >check_circle</span
+                > Mentoría para Dueños
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Planes Section -->
+    <section
+      class="py-16 md:py-section-gap bg-surface-container-low"
+      id="planes"
+    >
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <div class="text-center mb-12 md:mb-16">
+          <h2
+            class="text-3xl md:text-4xl font-bold text-primary mb-4 font-display"
+          >
+            Inversión en su Futuro
+          </h2>
+          <p class="text-lg text-on-surface-variant">
+            Escoja el nivel de soporte que su empresa necesita hoy.
+          </p>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-center"
+        >
+          <!-- Plan 1 -->
+          <div
+            class="bg-surface-container-lowest p-8 md:p-10 rounded-xl shadow-sm border border-outline-variant order-2 lg:order-1"
+          >
+            <h3 class="text-2xl font-bold text-primary mb-2">Emprendedor</h3>
+            <p class="text-on-surface-variant text-sm mb-6">
+              Ideal para profesionales independientes.
+            </p>
+            <div class="mb-8">
+              <span class="text-4xl font-bold text-primary">USD $250</span>
+              <span class="text-on-surface-variant text-sm">/mes</span>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm">Contabilidad Mensual Básica</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm">Declaración ITBIS</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm">Asesoría vía WhatsApp</span>
+              </li>
+            </ul>
+            <button
+              class="w-full border-2 border-primary py-3 rounded-lg font-bold text-primary hover:bg-primary hover:text-white transition-all"
+              >Seleccionar Plan</button
+            >
+          </div>
+          <!-- Plan 2 (Featured) -->
+          <div
+            class="bg-primary p-8 md:p-10 rounded-xl shadow-2xl relative transform lg:scale-105 z-10 order-1 lg:order-2"
+          >
+            <div
+              class="absolute -top-4 left-1/2 -translate-x-1/2 bg-secondary text-primary px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider"
+            >
+              RECOMENDADO
+            </div>
+            <h3 class="text-2xl font-bold text-secondary mb-2">Pyme</h3>
+            <p class="text-tertiary-fixed text-sm mb-6">
+              El estándar de oro para negocios en crecimiento.
+            </p>
+            <div class="mb-8">
+              <span class="text-4xl font-bold text-white">USD $550</span>
+              <span class="text-tertiary-fixed text-sm">/mes</span>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm text-white font-medium"
+                  >Outsourcing de Nómina</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm text-white font-medium"
+                  >Gestión DGII Completa</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm text-white font-medium"
+                  >Reunión Trimestral de Estrategia</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm text-white font-medium"
+                  >Análisis de Costos</span>
+              </li>
+            </ul>
+            <button
+              class="w-full bg-secondary py-4 rounded-lg font-bold text-primary hover:opacity-90 transition-all shadow-lg"
+              >Solicitar Propuesta</button
+            >
+          </div>
+          <!-- Plan 3 -->
+          <div
+            class="bg-surface-container-lowest p-8 md:p-10 rounded-xl shadow-sm border border-outline-variant order-3"
+          >
+            <h3 class="text-2xl font-bold text-primary mb-2">Corporativo</h3>
+            <p class="text-on-surface-variant text-sm mb-6">
+              Para estructuras complejas y alto volumen.
+            </p>
+            <div class="mb-8">
+              <span class="text-4xl font-bold text-primary">USD $950</span>
+              <span class="text-on-surface-variant text-sm">/mes</span>
+            </div>
+            <ul class="space-y-4 mb-8">
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm">Director Financiero Externo</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm">Auditorías de Control Interno</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-secondary"
+                  >check</span
+                >
+                <span class="text-sm">Soporte Legal Corporativo</span>
+              </li>
+            </ul>
+            <button
+              class="w-full border-2 border-primary py-3 rounded-lg font-bold text-primary hover:bg-primary hover:text-white transition-all"
+              >Contratar Premium</button
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimonios Section -->
+    <section class="py-16 md:py-section-gap bg-surface-container-lowest">
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <div class="text-center mb-12 md:mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold text-primary font-display">
+            La Confianza de Nuestros Aliados
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="relative">
+            <div
+              class="bg-surface-container-low p-8 md:p-12 rounded-3xl relative"
+            >
+              <span
+                class="material-symbols-outlined text-6xl text-secondary absolute -top-8 left-4 md:left-8 opacity-20 fill-1"
+                >format_quote</span
+              >
+              <p class="text-lg italic text-primary leading-relaxed mb-8">
+                "Pasar de la informalidad a tener una estructura clara con
+                Ordena Tu Negocio RD fue la mejor inversión de mi carrera. Ahora
+                puedo enfocarme en vender, sabiendo que mis impuestos y finanzas
+                están bajo control total."
+              </p>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-16 h-16 rounded-full overflow-hidden border-2 border-secondary shrink-0"
+                >
+                  <img
+                    alt="Testimonio"
+                    class="w-full h-full object-cover"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhEW3AeETQtFIp4a5BaPZK9RuDzka_Uxf1pFj0_UCovCcQfxs_7-bkFnzZGcuYUvXCbw0EZc7mUgL1b08M_ve0nwzUkJd16zHiM9e8APTpw7H8_iVLOzaTK9dFEX-0nlftEO_zEUrnBo9_pRpBIdIpfzbZDPVcfrFlGcx3qc_-8lFgQ_LCxNLg9lrtdNr7JtawCylgcg6jmNiBunqTcGu-FJTH3EEQY0yqiotC6bY-7Ai7ocXRGTp1V9aZPl8G38ZPQbN8OmG962k"
+                  />
+                </div>
+                <div>
+                  <h5 class="font-bold text-primary">Ing. Maria Rodriguez</h5>
+                  <p
+                    class="text-xs text-on-surface-variant uppercase font-semibold"
+                  >
+                    CEO — TechSolutions Dominicana
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4 md:gap-6">
+            <div
+              class="p-6 bg-surface-container-low rounded-xl border border-outline-variant flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-3xl md:text-4xl font-bold text-secondary mb-2"
+                >+150</span
+              >
+              <p
+                class="text-[10px] md:text-xs font-bold text-primary uppercase tracking-widest"
+              >
+                Clientes Activos
+              </p>
+            </div>
+            <div
+              class="p-6 bg-surface-container-low rounded-xl border border-outline-variant flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-3xl md:text-4xl font-bold text-secondary mb-2"
+                >98%</span
+              >
+              <p
+                class="text-[10px] md:text-xs font-bold text-primary uppercase tracking-widest"
+              >
+                Retención
+              </p>
+            </div>
+            <div
+              class="p-6 bg-surface-container-low rounded-xl border border-outline-variant flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-3xl md:text-4xl font-bold text-secondary mb-2"
+                >10+</span
+              >
+              <p
+                class="text-[10px] md:text-xs font-bold text-primary uppercase tracking-widest"
+              >
+                Años de Experiencia
+              </p>
+            </div>
+            <div
+              class="p-6 bg-surface-container-low rounded-xl border border-outline-variant flex flex-col items-center justify-center text-center"
+            >
+              <span class="text-3xl md:text-4xl font-bold text-secondary mb-2"
+                >0</span
+              >
+              <p
+                class="text-[10px] md:text-xs font-bold text-primary uppercase tracking-widest"
+              >
+                Multas Fiscales
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Formulario Section -->
+    <section
+      class="py-16 md:py-section-gap bg-primary text-white"
+      id="contacto"
+    >
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+      >
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+          <div class="text-center lg:text-left">
+            <h2
+              class="text-3xl md:text-5xl font-bold mb-8 leading-tight font-display"
+            >
+              ¿Listo para poner orden a sus finanzas?
+            </h2>
+            <p
+              class="text-lg md:text-xl text-tertiary-fixed mb-12 leading-relaxed"
+            >
+              Agende una consultoría de diagnóstico gratuita de 15 minutos y
+              descubra cómo podemos optimizar su rentabilidad hoy mismo.
+            </p>
+            <div class="space-y-6 text-left max-w-md mx-auto lg:mx-0">
+              <div class="flex items-center gap-6">
+                <div
+                  class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary shrink-0"
+                >
+                  <span class="material-symbols-outlined">call</span>
+                </div>
+                <div>
+                  <p
+                    class="text-xs font-bold uppercase text-tertiary-fixed tracking-wider"
+                  >
+                    Teléfono Directo
+                  </p>
+                  <p class="text-lg font-bold">+1 (809) 555-0123</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-6">
+                <div
+                  class="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-secondary shrink-0"
+                >
+                  <span class="material-symbols-outlined">location_on</span>
+                </div>
+                <div>
+                  <p
+                    class="text-xs font-bold uppercase text-tertiary-fixed tracking-wider"
+                  >
+                    Oficina Principal
+                  </p>
+                  <p class="text-lg font-bold leading-snug">
+                    Av. Winston Churchill, Blue Mall Tower, Santo Domingo
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-surface-container-lowest p-6 md:p-10 rounded-2xl text-on-surface"
+          >
+            <form class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-primary"
+                    >Nombre Completo</label
+                  >
+                  <input
+                    class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none"
+                    placeholder="Ej. Juan Pérez"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-2">
+                  <label class="text-sm font-semibold text-primary"
+                    >Correo Empresarial</label
+                  >
+                  <input
+                    class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none"
+                    placeholder="juan@empresa.com"
+                    type="email"
+                  />
+                </div>
+              </div>
+              <div class="space-y-2">
+                <label class="text-sm font-semibold text-primary"
+                  >Servicio de Interés</label
+                >
+                <select
+                  class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none"
+                >
+                  <option>Consultoría de Impuestos</option>
+                  <option>Outsourcing Contable</option>
+                  <option>Gestión de Nómina</option>
+                  <option>Otro Servicio</option>
+                </select>
+              </div>
+              <div class="space-y-2">
+                <label class="text-sm font-semibold text-primary">Mensaje</label
+                >
+                <textarea
+                  class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none"
+                  placeholder="Describa brevemente los desafíos de su empresa..."
+                  rows="4"></textarea>
+              </div>
+              <button
+                class="w-full bg-primary text-white py-4 rounded-lg font-bold text-sm uppercase tracking-[0.2em] hover:opacity-90 transition-all shadow-xl"
+                type="submit"
+              >
+                Enviar Solicitud
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</MainLayout>

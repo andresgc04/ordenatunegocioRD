@@ -1,0 +1,145 @@
+<header class="bg-surface sticky top-0 z-50 shadow-sm">
+  <nav
+    class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20"
+  >
+    <div class="flex items-center gap-2">
+      <img
+        alt="Ordena Tu Negocio RD Logo"
+        class="h-12 w-auto object-contain"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwLRmPnE5qpcSBioYB7XTCEsO98J9kKOcIuBeU5pVhJWzBLqzJYxwQLPO6S3-_56UCla9quOqPwk6SFh1UyqIFOuJwc9kB_tYl8WrcMJrr97jNFARHuYFrk-pCxXKApSCQCbG44hUsGfeOV-Xb1qQWNWJ7XROl0DETJmEYcK-gg4BatVnl_WS5NZ9X52A4UwCNvQbzogkAmR_QqEi3g0hAxlqUjLFABMJg3vt30DyFUR_P9RGsYrfVXCBu8jNxpw_j5kUpCI3lxYg"
+      />
+    </div>
+    <!-- Desktop Menu -->
+    <div class="hidden lg:flex items-center gap-8">
+      <a
+        class="text-primary font-bold border-b-2 border-secondary text-sm tracking-wide hover:text-secondary transition-colors duration-200"
+        href="#inicio">Nosotros</a
+      >
+      <a
+        class="text-on-surface-variant font-medium text-sm tracking-wide hover:text-secondary transition-colors duration-200"
+        href="#servicios">Servicios</a
+      >
+      <a
+        class="text-on-surface-variant font-medium text-sm tracking-wide hover:text-secondary transition-colors duration-200"
+        href="#planes">Planes</a
+      >
+      <a
+        class="text-on-surface-variant font-medium text-sm tracking-wide hover:text-secondary transition-colors duration-200"
+        href="#contacto">Contacto</a
+      >
+    </div>
+    <div class="flex items-center gap-4">
+      <button
+        class="hidden sm:block bg-secondary text-primary text-sm font-bold px-6 py-3 rounded hover:opacity-90 active:scale-95 transition-all"
+      >
+        Asesoría Gratis
+      </button>
+      <!-- Hamburger Menu Button -->
+      <button
+        class="lg:hidden text-primary p-2 focus:outline-none"
+        id="menu-toggle"
+      >
+        <span class="material-symbols-outlined text-3xl">menu</span>
+      </button>
+    </div>
+  </nav>
+  <!-- Fullscreen Mobile Menu -->
+  <div
+    class="fixed inset-0 w-full h-full bg-primary z-[60] lg:hidden flex flex-col items-center justify-center opacity-0 invisible pointer-events-none transition-all duration-500 ease-in-out"
+    id="mobile-menu"
+  >
+    <!-- Close Button -->
+    <button
+      class="absolute top-6 right-margin-mobile text-white p-2"
+      id="menu-close"
+    >
+      <span class="material-symbols-outlined text-4xl">close</span>
+    </button>
+    <!-- Logo in Menu -->
+    <div class="absolute top-6 left-margin-mobile">
+      <img
+        alt="Logo"
+        class="h-12 w-auto brightness-0 invert"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwLRmPnE5qpcSBioYB7XTCEsO98J9kKOcIuBeU5pVhJWzBLqzJYxwQLPO6S3-_56UCla9quOqPwk6SFh1UyqIFOuJwc9kB_tYl8WrcMJrr97jNFARHuYFrk-pCxXKApSCQCbG44hUsGfeOV-Xb1qQWNWJ7XROl0DETJmEYcK-gg4BatVnl_WS5NZ9X52A4UwCNvQbzogkAmR_QqEi3g0hAxlqUjLFABMJg3vt30DyFUR_P9RGsYrfVXCBu8jNxpw_j5kUpCI3lxYg"
+      />
+    </div>
+    <div class="flex flex-col items-center gap-8 text-center">
+      <a
+        class="text-white text-3xl font-bold hover:text-secondary transition-colors mobile-nav-link"
+        href="#inicio">Nosotros</a
+      >
+      <a
+        class="text-white text-3xl font-bold hover:text-secondary transition-colors mobile-nav-link"
+        href="#servicios">Servicios</a
+      >
+      <a
+        class="text-white text-3xl font-bold hover:text-secondary transition-colors mobile-nav-link"
+        href="#planes">Planes</a
+      >
+      <a
+        class="text-white text-3xl font-bold hover:text-secondary transition-colors mobile-nav-link"
+        href="#contacto">Contacto</a
+      >
+      <button
+        class="mt-8 bg-secondary text-primary text-xl font-bold px-10 py-5 rounded-full shadow-lg active:scale-95 transition-all"
+      >
+        Asesoría Gratis
+      </button>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Fullscreen Mobile Menu Logic
+  const menuToggle = document.getElementById("menu-toggle");
+  const menuClose = document.getElementById("menu-close");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+  const toggleMenu = (show) => {
+    if (show) {
+      mobileMenu.classList.remove(
+        "opacity-0",
+        "invisible",
+        "pointer-events-none",
+      );
+      mobileMenu.classList.add("opacity-100", "visible", "pointer-events-auto");
+      document.body.classList.add("overflow-hidden");
+    } else {
+      mobileMenu.classList.add("opacity-0", "invisible", "pointer-events-none");
+      mobileMenu.classList.remove(
+        "opacity-100",
+        "visible",
+        "pointer-events-auto",
+      );
+      document.body.classList.remove("overflow-hidden");
+    }
+  };
+
+  menuToggle.addEventListener("click", () => toggleMenu(true));
+  menuClose.addEventListener("click", () => toggleMenu(false));
+
+  mobileNavLinks.forEach((link) => {
+    link.addEventListener("click", () => toggleMenu(false));
+  });
+
+  // Simple scroll reveal interaction
+  document.addEventListener("DOMContentLoaded", () => {
+    const observerOptions = {
+      threshold: 0.1,
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove("opacity-0", "translate-y-10");
+          entry.target.classList.add("opacity-100", "translate-y-0");
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll(".reveal-card").forEach((card) => {
+      observer.observe(card);
+    });
+  });
+</script>
