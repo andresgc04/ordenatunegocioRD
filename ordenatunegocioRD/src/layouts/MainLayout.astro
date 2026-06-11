@@ -3,6 +3,7 @@ import "../styles/global.css";
 
 import MainHeader from "../components/header/MainHeader.astro";
 import MainFooter from "../components/footer/MainFooter.astro";
+import MainFloatWhatsAppButton from "../components/float-whatsapp-button/MainFloatWhatsAppButton.astro";
 
 interface Props {
   title: string;
@@ -36,5 +37,6 @@ const { title } = Astro.props;
     <slot />
 
     <MainFooter />
+    <MainFloatWhatsAppButton />
   </body>
 </html>
