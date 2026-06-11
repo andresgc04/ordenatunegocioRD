@@ -37,13 +37,13 @@
       <div class="flex gap-4">
         <a
           class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-secondary hover:text-primary transition-all"
-          href="#"
+          href="/"
         >
           <span class="material-symbols-outlined text-sm">public</span>
         </a>
         <a
           class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-secondary hover:text-primary transition-all"
-          href="#"
+          href="https://linktr.ee/ordenatunegociord"
         >
           <span class="material-symbols-outlined text-sm">share</span>
         </a>
@@ -52,9 +52,19 @@
   </div>
   <div class="border-t border-white/5 py-6 text-center">
     <p
+      id="copyright"
       class="text-[10px] md:text-xs text-tertiary-fixed/40 font-medium px-4 tracking-wider"
     >
-      © 2024 Ordena Tu Negocio RD. Todos los derechos reservados.
     </p>
   </div>
 </footer>
+
+<script>
+  const copyright = document.querySelector(
+    "#copyright",
+  ) as HTMLParagraphElement;
+
+  const currentYear: number = new Date().getFullYear();
+
+  copyright.innerText = `© ${currentYear} Ordena Tu Negocio RD. Todos los derechos reservados.`;
+</script>
